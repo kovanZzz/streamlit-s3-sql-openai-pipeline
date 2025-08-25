@@ -4,11 +4,8 @@ This project is a data processing and analysis pipeline that integrates various 
 
 ## Attestation and Contribution Declaration:
 WE ATTEST THAT WE HAVEN’T USED ANY OTHER STUDENTS’ WORK IN OUR
-ASSIGNMENT AND ABIDE BY THE POLICIES LISTED IN THE STUDENT HANDBOOK
-Contribution:
-a. Chiu Meng Che: 33%
-b. Shraddha Bhandarkar: 33%
-c. Kefan Zhang: 33%
+
+
 
 ## WorkFlow Diagrams
 
